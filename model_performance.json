@@ -1,0 +1,42 @@
+{
+    "Logistic Regression": {
+        "Train Accuracy": 0.9641176470588235,
+        "Test Accuracy": 0.9483568075117371,
+        "Precision": 0.9464861081860914,
+        "Recall": 0.9483568075117371,
+        "F1-Score": 0.9467604001595863,
+        "Overfitting": 0.015760839547086403
+    },
+    "Decision Tree": {
+        "Train Accuracy": 0.9976470588235294,
+        "Test Accuracy": 0.9812206572769953,
+        "Precision": 0.9810468873849155,
+        "Recall": 0.9812206572769953,
+        "F1-Score": 0.9809474207009752,
+        "Overfitting": 0.016426401546534186
+    },
+    "Random Forest": {
+        "Train Accuracy": 0.971764705882353,
+        "Test Accuracy": 0.9413145539906104,
+        "Precision": 0.942218022739849,
+        "Recall": 0.9413145539906104,
+        "F1-Score": 0.9357967369631551,
+        "Overfitting": 0.030450151891742605
+    },
+    "SVM": {
+        "Train Accuracy": 0.9735294117647059,
+        "Test Accuracy": 0.9483568075117371,
+        "Precision": 0.9471224350253516,
+        "Recall": 0.9483568075117371,
+        "F1-Score": 0.9461239619644933,
+        "Overfitting": 0.025172604252968744
+    },
+    "KNN": {
+        "Train Accuracy": 0.9647058823529412,
+        "Test Accuracy": 0.9248826291079812,
+        "Precision": 0.9215899694013474,
+        "Recall": 0.9248826291079812,
+        "F1-Score": 0.9198957906134235,
+        "Overfitting": 0.039823253244959944
+    }
+}
